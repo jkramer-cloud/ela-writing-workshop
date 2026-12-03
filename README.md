@@ -1,3 +1,14 @@
+The updated workshop now includes:
+- Writing Guides in the top navigation and sidebar.
+- A comparison of RACES, RACECES and TIDE.
+- Color-coded writing instructions.
+- Guiding questions and sentence starters.
+- An original example passage with a completed TIDE paragraph.
+- An interactive writing self-review checklist.
+- Instructional source links.
+- A Back to PlayForge button.
+All existing writing tools and saved-draft functionality have been retained.
+
 # The Writing Workshop — RACES & RACECES
 
 A free, offline-capable HTML/CSS/JavaScript writing-coach app intended for grades 5–8. **No AI, API key, server, or subscription required.**
